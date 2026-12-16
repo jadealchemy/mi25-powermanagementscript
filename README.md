@@ -19,21 +19,20 @@ TDP: 200-250watts
 
 An AMD Instinct MI25 (Obviously x3)
 
-Flashing a WX9100 bios to the GPU of which I'll leave my copy of in the repository under ./useful/
+Flashing a WX9100 bios to the GPU of which I'll leave my copy of in the repository under ./useful/ along with a script to backup/flash the bios if you need it.
 
 pkexec
 
 liquidctl if you're using the same liquid cooler
 
-
+python3
 
 ```
-sudo apt install pkexec python3 python3-pip liquidctl 
+sudo apt install pkexec python3 liquidctl 
 ```
 ## Using
 simply run `unlock gpu (No Manager).sh` and it *should* just handle everything by itself. 
 
 ## Credits
-Uses UPP which you can find here!
-
 https://github.com/sibradzic/upp
+https://github.com/Strunzdesign/amdvbflash
