@@ -17,3 +17,6 @@ liquidctl if you're using the same liquid cooler
 sudo apt install pkexec liquidctl 
 ```
 
+
+Uses UPP which you can find here!
+https://github.com/sibradzic/upp
