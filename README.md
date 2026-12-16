@@ -35,4 +35,5 @@ simply run `unlock gpu (No Manager).sh` and it *should* just handle everything b
 
 ## Credits
 https://github.com/sibradzic/upp
+
 https://github.com/Strunzdesign/amdvbflash
