@@ -1,4 +1,4 @@
-#!/home/blithe/upp-venv/bin/python3
+#!./upp-venv/bin/python3
 import sys
 from pip._internal.cli.main import main
 if __name__ == '__main__':
