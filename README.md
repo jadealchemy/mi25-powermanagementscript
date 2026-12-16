@@ -28,7 +28,7 @@ liquidctl if you're using the same liquid cooler
 
 
 ```
-sudo apt install pkexec liquidctl 
+sudo apt install pkexec python3 python3-pip liquidctl 
 ```
 ## Using
 simply run `unlock gpu (No Manager).sh` and it *should* just handle everything by itself. 

@@ -1,4 +1,4 @@
-./bin/upp -p /sys/class/drm/card1/device/pp_table set --write PowerTuneTable/SocketPowerLimit=350 PowerTuneTable/SmallPowerLimit=350 PowerTuneTable/BatteryPowerLimit=350 VddcLookupTable/4/Vdd=1000 VddcLookupTable/5/Vdd=1000 VddcLookupTable/6/Vdd=1000 VddcLookupTable/7/Vdd=1000 
+./upp-venv/bin/upp -p /sys/class/drm/card1/device/pp_table set --write PowerTuneTable/SocketPowerLimit=350 PowerTuneTable/SmallPowerLimit=350 PowerTuneTable/BatteryPowerLimit=350 VddcLookupTable/4/Vdd=1000 VddcLookupTable/5/Vdd=1000 VddcLookupTable/6/Vdd=1000 VddcLookupTable/7/Vdd=1000 
 echo manual | tee /sys/class/drm/card1/device/power_dpm_force_performance_level
 
 #Not recommended but you're free to mess with if you'd like. 
